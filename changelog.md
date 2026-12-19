@@ -1,54 +1,61 @@
-# v 2.1
+# v 2.1.1
 
-This version adds the new blocks for version 26.4, and a few other misc changes for items.
+This version adds support for its first mod with new blocks! I have been enjoying playing [Jabs Fixed Minecraft](https://modrinth.com/mod/jabs-fixed-minecraft) lately so wanted to add the new blocks to stay consistent. I am also working on a Bare Bones retexture resource packfor it, but that is a while off.
+
+Respackopts compatibility with [Bare Bones - Texture Tweaks](https://modrinth.com/resourcepack/bare-bones-texture-tweaks) has also been added.
 
 ## Notable changes:
-- Added calcite, polished calcite, and polished calcite bricks blockset
-- Added packed ice bricks blockset
-- Added snow bricks blockset
-- Added rail blockset
+- Added all blocks from [Jabs Fixed Minecraft](https://modrinth.com/mod/jabs-fixed-minecraft)
+- Retextured horse and wolf armour
+- Compatibility with [Bare Bones - Texture Tweaks](https://modrinth.com/resourcepack/bare-bones-texture-tweaks)
 
-### Fixes:
-- Fixed sulfur spike model
+## Fixes:
+
+- Fixed weathered copper lantern model (when lanterns option / weskerson compat is disabled) 
 
 ## Blocks
 
-### Changed:
+### Changes to vanilla items:
 
-- snow block
-- calcite
-- jukebox (to it's new texture)
+#### Minecraft: 
+
+- all horse armours
+- wolf armor
+
+#### Jabs Fixed MC:
+
+- dragon firework rocket
+- chainmail horse armor
 
 ### Added:
 
-- activator rail
-- armor stand
-- cobweb
-- detector rail
-- powered rail
-- rail
-- brittle ice
-- calcite pillar
-- calcite slab
-- calcite stairs
-- calcite wall
-- chiseled packed ice
-- chiseled soulshale
-- ice crystal
-- icicle
-- packed ice bricks
-- packed ice brick slab
-- packed ice brick stairs
-- packed ice brick wall
-- polished calcite
-- polished calcite bricks
-- polished calcite brick slab
-- polished calcite brick stairs
-- polished calcite brick wall
-- polished calcite slab
-- polished calcite stairs
-- polished calcite wall
-- snow bricks
-- snow brick slab
-- snow brick stairs
-- snow brick wall
+#### Jabs Fixed MC:
+
+- azalea button
+- azalea door
+- azalea fence
+- azalea fence gate
+- azalea hanging sign
+- azalea log
+- azalea planks
+- azalea pressure plate
+- azalea shelf
+- azalea sign
+- azalea slab
+- azalea stairs
+- azalea trapdoor
+- azalea wood
+- chipped netherite anvil
+- copper rail
+- damaged netherite anvil
+- exposed copper rail
+- netherite anvil
+- oxidized copper rail
+- redstone lantern
+- stripped azalea log
+- stripped azalea wood
+- waxed copper rail
+- waxed exposed copper rail
+- waxed oxidized copper rail
+- waxed weathered copper rail
+- weathered copper rail

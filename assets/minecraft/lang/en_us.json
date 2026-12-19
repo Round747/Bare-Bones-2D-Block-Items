@@ -24,6 +24,8 @@
   "rpo.twoDimensionalBlockItems.customisation.dusts": "Dusts And Powders",
   "rpo.twoDimensionalBlockItems.customisation.dusts.tooltip": "Makes items like gunpowder, glowstone dust, and sugar visually distinct from one another",
   "rpo.twoDimensionalBlockItems.customisation.bricks": "Bricks",
-  "rpo.twoDimensionalBlockItems.compatability.freshFlowers": "Fresh Flowers and Plants"
+  "rpo.twoDimensionalBlockItems.compatability.freshFlowers": "Fresh Flowers and Plants",
+  "rpo.twoDimensionalBlockItems.compatability.textureTweaks": "Bare Bones - Texture Tweaks"
+
   
 }

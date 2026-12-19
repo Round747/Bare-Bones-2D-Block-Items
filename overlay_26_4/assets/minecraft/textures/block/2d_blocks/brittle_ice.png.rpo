@@ -1,0 +1,4 @@
+{
+    "condition": "!compatability.textureTweaks",
+    "fallback": "assets/minecraft/textures/block/2d_blocks/texture_tweaks_compat/brittle_ice.png"
+}

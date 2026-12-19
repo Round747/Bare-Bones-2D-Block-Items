@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "fixedminecraft:block/2d_blocks/oxidized_copper_rail"
+    }
+}
